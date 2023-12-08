@@ -1,12 +1,11 @@
-# OML projects usually consist of nested OML files (.oml), a catalog file (.xml), and a build file (.gradle).
+# Parts of a Project
+OML projects usually consist of nested OML files (.oml), a catalog file (.xml), and a build file (.gradle).
 
 1. Each OML file describes an ontology, and each ontology has a unique IRI (namespace). OML files are written in textual BNF and they have a mapping by some rule in the catalog file.
-
 2. The catalog file maps OML IRIs to their corresponding file path.
+3. Build files contain dependencies of your OML project and side effects of analysis performed on your OML project using OML Rosetta. However, these may be omitted since the minimum that PlantUML needs to function are `my_ontology.oml` ontology files whose imports can all be resolved with `catalog.xml`.
 
-3. Build files contain dependencies of your OML project and side effects of analysis performed on your OML project using OML Rosetta.
-
-# Steps
+# Create a Project
 
 1. Download OML Rosetta and create a new workspace
 2. Right-click the created subfolder and select New -> OML Model
