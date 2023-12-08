@@ -9,23 +9,6 @@ The PlantOML application is inspired from the PlantUML web application, which pr
 ## What is OML?
 Ontological Modeling Language (OML) is a modeling language specified at https://www.opencaesar.io/oml/. It is used to create system engineering vocabularies that can describe systems. OML supports several concrete members such as Aspect, Concept, Relation Entity, Structure, Scalar, Annotation Property, Concept instance, and Relation Instance. You can define Vocabularies, Vocabulary Bundles, Descriptions, and Description Bundles. Vocabularies are a set of ways to describe a system or object, and vocabulary bundles allow you to do closed-system analysis. A description is an instance of the vocabulary and a description bundle similarly lets you do closed-system analysis. OML has the following beneficial characteristics: expressivity, modularity, extensibility, and description logic. It’s concise and easy to understand syntax makes it a great choice to model complex systems. By generating graphs of these complex systems, PlantOML can give you a way to better visualize the relationships in your system.
 
-## Get Started
-### OML projects usually consist of nested OML files (.oml), a catalog file (.xml), and a build file (.gradle).
-
-1. Each OML file describes an ontology, and each ontology has a unique IRI (namespace). OML files are written in textual BNF and they have a mapping by some rule in the catalog file.
-
-2. The catalog file maps OML IRIs to their corresponding file path.
-
-3. Build files contain dependencies of your OML project and side effects of analysis performed on your OML project using OML Rosetta.
-
-### Steps
-
-1. Download OML Rosetta and create a new workspace
-2. Right-click the created subfolder and select New -> OML Model
-3. Create various Vocabularies, Vocabulary Bundles, Descriptions, and Description Bundles
-4. Run Gradle build tasks to check for logical consistency in your model
-5. Download the directory of your OML project
-
 Once you have an OML project directory, go to the PlantOML online server and upload your directory with the choose file button. You can edit any files you want straight from the browser. Then, pick options for how you want your graph generated and submit.
 
 For each file, we will generate an OML graph with the format of <filename>.png. (convert this into a nice HTML structure)
