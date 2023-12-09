@@ -1,3 +1,5 @@
+Back to [[Home]]
+
 # Installation
 
 TODO
@@ -9,3 +11,5 @@ TODO
 # VSCode view
 
 TODO
+
+Back to [[Home]]
