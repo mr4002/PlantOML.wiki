@@ -1,3 +1,5 @@
+Back to [[Home]]
+
 # Introduction
 PlantOML is a graph visualization tool which allows the user to input an OML file and retrieve a visualization of that file as a graph image. The visualization part is an automatic process handled by the application's backend, which uses a custom-built OML to DOT compiler to then input the translated DOT grammar into GraphViz, a pre-existing graph visualization tool. The returned images are given to the user in multiple optional formats, with the default being a png file.
 
@@ -10,3 +12,5 @@ Ontological Modeling Language (OML) is a modeling language specified at https://
 Once you have an OML project directory, go to the PlantOML online server and upload your directory with the choose file button. You can edit any files you want straight from the browser. Then, pick options for how you want your graph generated and submit.
 
 For each file, we will generate an OML graph with the format of <filename>.png. (convert this into a nice HTML structure)
+
+Back to [[Home]]
