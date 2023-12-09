@@ -35,5 +35,5 @@ c) Your project -> verification -> check \
 ![Screenshot 2023-12-08 170026](https://github.com/mr4002/PlantOML/assets/79605824/5f39024d-2176-4c89-a1c3-1c281fc5fd01)
 ![Screenshot 2023-12-08 170124](https://github.com/mr4002/PlantOML/assets/79605824/d089246d-7ace-4488-a8ef-e2c7a0fd4fe1)
 ![Screenshot 2023-12-08 170738](https://github.com/mr4002/PlantOML/assets/79605824/4dbde020-0323-4460-8164-37fde82d1196)
-![Screenshot 2023-12-08 170820](https://github.com/mr4002/PlantOML/assets/79605824/4b20bf5f-457a-4556-bd50-7364db9681ec)
-5. Download the directory of your OML project
+![Screenshot 2023-12-08 170820](https://github.com/mr4002/PlantOML/assets/79605824/4b20bf5f-457a-4556-bd50-7364db9681ec) \
+Now your OML project is ready to go! Proceed to [[using PlantOML|Getting Started: PlantOML]]
