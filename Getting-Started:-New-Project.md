@@ -5,7 +5,13 @@ OML projects usually consist of nested OML files (.oml), a catalog file (.xml), 
 2. The catalog file maps OML IRIs to their corresponding file path.
 3. Build files contain dependencies of your OML project and side effects of analysis performed on your OML project using OML Rosetta. However, these may be omitted since the minimum that PlantUML needs to function are `my_ontology.oml` ontology files whose imports can all be resolved with `catalog.xml`.
 
+# Clone a Project
+
+To work with an existing project, say from [openCAESAR](https://github.com/orgs/opencaesar/repositories), clone it into your local workspace.
+
 # Create a Project
+
+Alternatively to the method shown below, we provide a skeleton [starter project](https://github.com/MitchellParker/starter-oml-project) for if you are not interested in going through Rosetta, though using Rosetta for a new OML project is highly recommended.
 
 0. Download [OML Rosetta](https://github.com/opencaesar/oml-rosetta/releases/latest)
 1. Create a new project \
