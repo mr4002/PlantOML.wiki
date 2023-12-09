@@ -6,4 +6,4 @@ Welcome to the PlantOML Wiki! Here you can find some helpful info about what we 
 
 [[Getting Started: New OML Project]]
 
-[[Getting Started: PlantOML]]
+[[Getting Started: Using PlantOML]]
