@@ -7,7 +7,7 @@ OML projects usually consist of nested OML files (.oml), a catalog file (.xml), 
 
 # Create a Project
 
-1. Download OML Rosetta and create a new workspace
+1. Download [OML Rosetta](https://github.com/opencaesar/oml-rosetta/releases/latest) and create a new workspace
 2. Right-click the created subfolder and select New -> OML Model
 3. Create various Vocabularies, Vocabulary Bundles, Descriptions, and Description Bundles
 4. Run Gradle build tasks to check for logical consistency in your model
