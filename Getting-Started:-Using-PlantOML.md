@@ -36,6 +36,10 @@ From here, you can make edits to your OML project from within your browser, and 
 
 # VSCode view
 
-TODO
+1. From within VSCode, open the folder PlantOML/plantoml-extension/
+2. Run `npm i`
+3. Press F5
+4. In the new window, open an OML project
+5. Run the Visualize OML command from the command palette
 
 Back to [[Home]]
